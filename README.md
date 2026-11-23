@@ -18,10 +18,11 @@ half_add_sub.v	Arithmetic-circuit RTL
 half_add_sub_tb.v	Stimulus and VCD generation
 
 ### Verilog Program
-```
-```
+<img width="492" height="473" alt="image" src="https://github.com/user-attachments/assets/bcbab66b-af40-49e3-88d6-542e07cee651" />
+
 ### Testbench Program
 
+<img width="861" height="597" alt="image" src="https://github.com/user-attachments/assets/5c001018-f866-43df-a6c9-56060729b430" />
 
 ### Truth Table
 
@@ -86,25 +87,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 ### Output
 
 
-### Viva-Voce Questions
-
-•	What is a Half Adder, and what are its limitations compared to a Full Adder?
-
-•	What is a Half Subtractor, and what does the Borrow output signify?
-
-•	Why is the Sum/Difference expression identical (A⊕B) for both circuits, while Carry and Borrow differ?
-
-•	What gate realizes the XOR function, and why is it central to both circuits?
-
-•	What is the purpose of a Verilog testbench?
-
-•	Why is a VCD file generated, and what does $dumpvars(0, tb) do?
-
-•	What is the purpose of ./simv?
-
-•	What is the difference between simulation and synthesis?
-
-•	How would you extend this design to a Full Adder/Full Subtractor?
+<img width="1920" height="1080" alt="Screenshot (17)" src="https://github.com/user-attachments/assets/5d9124b1-9a9e-4052-9fe9-5d3480b3c817" />
 
 ### Result
 
